@@ -1,0 +1,68 @@
+[
+  {
+    "test": "Image inference with original endoscopy sample",
+    "exit_code": 0,
+    "seconds": 11.81,
+    "stdout": "Saved mask to LOCAL_TEST_INPUTS/image_mask.png\n",
+    "status": "PASS"
+  },
+  {
+    "test": "Frame-wise video inference with original video (3 frames)",
+    "exit_code": 0,
+    "seconds": 16.49,
+    "stdout": "{'mode': 'framewise', 'input_frames': 3, 'output_frames': 3, 'codec': 'mp4v', 'size': 320, 'threshold': 0.5, 'audio_preserved': False}\n",
+    "status": "PASS"
+  },
+  {
+    "test": "Temporal video inference with original video (5 frames, 1 center frame)",
+    "exit_code": 0,
+    "seconds": 11.11,
+    "stdout": "{'mode': 'temporal', 'input_frames': 5, 'output_frames': 1, 'codec': 'mp4v', 'size': 320, 'threshold': 0.5, 'audio_preserved': False}\n",
+    "status": "PASS"
+  },
+  {
+    "test": "Decode generated framewise.mp4",
+    "status": "PASS",
+    "decoded_frames": 3,
+    "shape": [
+      480,
+      852,
+      3
+    ]
+  },
+  {
+    "test": "Decode generated temporal.mp4",
+    "status": "PASS",
+    "decoded_frames": 1,
+    "shape": [
+      480,
+      852,
+      3
+    ]
+  },
+  {
+    "test": "Image mask dimensions and values",
+    "status": "PASS",
+    "shape": [
+      256,
+      256
+    ],
+    "foreground_fraction": 0.152923583984375
+  },
+  {
+    "test": "Original source and report hashes plus Python syntax",
+    "status": "PASS",
+    "output": "Original hash checks: 111; Python syntax checks: 45\nPASS: static integrity only, not full runtime validation."
+  },
+  {
+    "test": "Extract all 13 original checkpoints to local release folder",
+    "status": "PASS",
+    "bytes": 2046760989,
+    "output": "best_epoch_16.pth: verified\nbest_epoch_20.pth: verified\nbest_epoch_24.pth: verified\nu2net_epoch50_320px.pth: verified\nbest_model_batch8_lr1.5e-4_ep50.pth: verified\nbest_model_batch8_lr1e-4_ep50_lossBCE_Dice.pth: verified\nbest_model_batch8_lr1e-4_ep50_lossBCE_Dice_ElasticTransform.pth: verified\nbest_model_batch12_lr1e-4_ep50_th0.55.pth: verified\nbest_model_batch8_lr1e-4_ep100_main.pth: verified\nbest_model_batch8_lr1e-4_ep50.pth: verified\nbest_model_batch8_lr1e-4_ep20.pth: verified\nbest_model_batch8_lr1e-4_ep50_min20.pth: verified\nbest_model_batch8_lr2e-4_ep50.pth: verified\n13 original checkpoint files verified. No training or upload performed."
+  },
+  {
+    "test": "Local links in new documentation",
+    "status": "PASS",
+    "missing": []
+  }
+]

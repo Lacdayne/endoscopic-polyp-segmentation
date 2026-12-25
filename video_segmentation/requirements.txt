@@ -1,0 +1,12 @@
+# Source-derived dependencies; not a verified lockfile.
+torch
+torchvision
+numpy
+opencv-python
+pillow
+albumentations
+flask
+flask-cors
+tqdm
+matplotlib
+pandas

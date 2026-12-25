@@ -1,0 +1,16 @@
+archive,disposition,reason,files
+polyseg1.zip,checkpoint,Original checkpoint; separate release asset,3
+polyseg1.zip,local_only,Bulk dataset/clinical media or runtime output; preserve locally,14
+polyseg1.zip,local_only,Git/IDE/cache or sensitive environment file,11
+polyseg2.zip,checkpoint,Original checkpoint; separate release asset,1
+polyseg2.zip,local_only,Bulk dataset/clinical media or runtime output; preserve locally,874
+polyseg2.zip,local_only,Git/IDE/cache or sensitive environment file,39
+polyseg2.zip,local_only,Non-source or media not approved for redistribution,1
+polyseg2.zip,local_only,"Upstream illustrative media, not project research",37
+polyseg2.zip,private_reference,"Original guide; transcribe relevant commands, do not publish private document",1
+result1.zip,checkpoint,Original experiment weight; separate release asset,3
+result2.zip,checkpoint,Original experiment weight; separate release asset,3
+result3.zip,checkpoint,Original experiment weight; separate release asset,3
+u2net2.zip,local_only,Bulk dataset/clinical media or runtime output; preserve locally,110
+u2net2.zip,local_only,Git/IDE/cache or sensitive environment file,51
+u2net2.zip,review_only,Original early experiment visual retained in separate media review bundle,4

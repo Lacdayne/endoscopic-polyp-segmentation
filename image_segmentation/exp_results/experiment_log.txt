@@ -1,0 +1,4 @@
+20251029_164936: uploaded_image -> seg_result_20251029_164936.png
+20251029_165704: uploaded_image -> seg_result_20251029_165704.png
+20251029_165950: uploaded_image -> seg_result_20251029_165950.png
+20251029_170004: uploaded_image -> seg_result_20251029_170004.png

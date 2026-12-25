@@ -1,0 +1,56 @@
+figure,caption,docx_part,path,sha256,disposition
+1,Hình 1: Workflow tổng thể của hệ thống,/word/media/image2.png,assets/report_originals/figure_01_01_01.png,4f36d0673fe6979f506cb4d645cfe6c3d711693af4a824f3e5a2e724b3d1625e,public_plot_or_empty_ui
+2,Hình 2: Sơ dồ Histogram RBG và Grayscale (line plot),/word/media/image3.png,assets/report_originals/figure_02_01_01.png,ebb4ed53ea67ba0e204417dffa3b6f97a8c1c3fdadbf409860f82cf7ad2dbe95,public_plot_or_empty_ui
+3,Hình 3: Sơ đồ Histogram RBG và Grayscale (bar chat và desnsity plot),/word/media/image4.png,assets/report_originals/figure_03_01_01.png,43b133010025f61e04cd3bb29f8933410540289f1518c64596283323a980742f,public_plot_or_empty_ui
+3,Hình 3: Sơ đồ Histogram RBG và Grayscale (bar chat và desnsity plot),/word/media/image5.png,assets/report_originals/figure_03_02_01.png,a1e47a9ba114bc78f2504e751e3319f06334a91a89a20c864ac81a4c7fb1fbdc,public_plot_or_empty_ui
+4,Hình 4: Sơ đồ Stacked RGB Histogram,/word/media/image6.png,assets/report_originals/figure_04_01_01.png,e64d0729d3608a6aa734de4ba21f862ac45f29c1a65660fe3d89d5b953b7cbe3,public_plot_or_empty_ui
+5,Hình 5: Sơ đồ Loss Curve,/word/media/image7.png,assets/report_originals/figure_05_01_01.png,aed659aed8afe418e025c9114f80a8ca552f2bf435140094fde900fd9f89e6d3,public_plot_or_empty_ui
+6,Hình 6: Ma trận Confusion trên tập Validation,/word/media/image8.png,assets/report_originals/figure_06_01_01.png,a0fe72762e9c1b108c57e637b535bd5ef922ce370e6d394c9f4d5d308c9f2dd7,public_plot_or_empty_ui
+7,Hình 7: Các kết quả thực nghiệm trên mô hình ban đầu,/word/media/image9.png,report_figures/figure_07_01_01.png,26fb0575e8a0544b7793400862ea96640701c0bdbdc07e3d9cef7336664c68d8,review_before_publication
+7,Hình 7: Các kết quả thực nghiệm trên mô hình ban đầu,/word/media/image10.png,report_figures/figure_07_02_01.png,0212d1d1e009d3534cc96470a25a4c12bf3026e00dd743a4149b5556bb54c7c7,review_before_publication
+7,Hình 7: Các kết quả thực nghiệm trên mô hình ban đầu,/word/media/image11.png,report_figures/figure_07_03_01.png,2908464c295281bb3218aee315756726fa511001883651ed03ee29e47d14a482,review_before_publication
+7,Hình 7: Các kết quả thực nghiệm trên mô hình ban đầu,/word/media/image12.png,report_figures/figure_07_04_01.png,5955d80210fd595bd6f24accc1fb5729c639e1d5b6e58884d93466d4bee93c0f,review_before_publication
+7,Hình 7: Các kết quả thực nghiệm trên mô hình ban đầu,/word/media/image13.png,report_figures/figure_07_05_01.png,1016bf00f8b956c4ebfc4465acff771855eb3f8ec0832769aa1b011bc017b21a,review_before_publication
+8,Hình 8: Ảnh minh họa cho từng trường hợp tăng cường,/word/media/image14.png,report_figures/figure_08_01_01.png,b7cb8d031a99e6f03b19656862145a639ef371ddde002261346d9b5cfa7ce936,review_before_publication
+8,Hình 8: Ảnh minh họa cho từng trường hợp tăng cường,/word/media/image15.png,report_figures/figure_08_02_01.png,79e60b323bff1e1bbd41d2a2c9be9d58a4f352b70e5b47caa60fecdddebed2e5,review_before_publication
+8,Hình 8: Ảnh minh họa cho từng trường hợp tăng cường,/word/media/image16.png,report_figures/figure_08_03_01.png,606597567097d420db410d600e81f9445a2f14556c4d8ac4a093486623c82e0a,review_before_publication
+8,Hình 8: Ảnh minh họa cho từng trường hợp tăng cường,/word/media/image17.png,report_figures/figure_08_04_01.png,2a143596bb997313ba4a11b9416e8fd6a6bff77d0589b7dafb1b0500ba06870f,review_before_publication
+8,Hình 8: Ảnh minh họa cho từng trường hợp tăng cường,/word/media/image18.png,report_figures/figure_08_05_01.png,8288bfd3789169f4e021b5e08798718267cdbd6136d2232df30bdc3376436c42,review_before_publication
+8,Hình 8: Ảnh minh họa cho từng trường hợp tăng cường,/word/media/image19.png,report_figures/figure_08_06_01.png,8c93c4af744aba7a625198b4e1031098034f93cf15c31c2477c4639c634528b1,review_before_publication
+8,Hình 8: Ảnh minh họa cho từng trường hợp tăng cường,/word/media/image20.png,report_figures/figure_08_07_01.png,bb5cacb8fe791921687dce44e1fda9f071a605ce14917b466638c5c2d0707b12,review_before_publication
+9,Hình 9: Sơ đồ Loss Curve,/word/media/image21.png,assets/report_originals/figure_09_01_01.png,7aaf2e0370cdc73a42b25c71f467445b34715f2c31b40428c3e518f23ad1b170,public_plot_or_empty_ui
+10,Hình 10: Ma trận Confusion,/word/media/image22.png,assets/report_originals/figure_10_01_01.png,4b40e835bd4f63aac0a78ede33a300b988a84a4315e87267d8bf9e25f666fd35,public_plot_or_empty_ui
+11,Hình 11: Các kết quả thực nghiệm trên mô hình tinh chỉnh,/word/media/image23.png,report_figures/figure_11_01_01.png,72c502717efbd4e689f78a3e4437568efe7843fba8f1636f3cde14fe21c508b4,review_before_publication
+11,Hình 11: Các kết quả thực nghiệm trên mô hình tinh chỉnh,/word/media/image24.png,report_figures/figure_11_02_01.png,d8e2a10e982b2a841ccb1cbfeab8cfee619fefd45e82af6c917b231dbf138053,review_before_publication
+11,Hình 11: Các kết quả thực nghiệm trên mô hình tinh chỉnh,/word/media/image25.png,report_figures/figure_11_03_01.png,f88bb464c1e54a3418b028c988fdc8d00cd1e4a5ea3b05f8612e8493c8754753,review_before_publication
+11,Hình 11: Các kết quả thực nghiệm trên mô hình tinh chỉnh,/word/media/image26.png,report_figures/figure_11_04_01.png,1d8aacba4afb8578fc2274c79155272a4c2c2618ef9b515ff439679e68556fd1,review_before_publication
+11,Hình 11: Các kết quả thực nghiệm trên mô hình tinh chỉnh,/word/media/image27.png,report_figures/figure_11_05_01.png,cacc11845765fa5a8fa1acbd22cad3548733b22cec7788d8b64c79ccb79b0af0,review_before_publication
+12,Hình 12: Biểu đồ so sánh các metric trước và sau tăng cường dữ liệu,/word/media/image28.png,assets/report_originals/figure_12_01_01.png,60d07ff78f8c8e6fa5b35251ff31c4dcc74d1dbf61ab084ec306f43c2890bd2d,public_plot_or_empty_ui
+13,Hình 13: Trực quan ảnh sao khi tăng cường của AI tạo sinh,/word/media/image29.png,report_figures/figure_13_01_01.png,971f8c7fe4f5b6fb209132949f0c57f0fd65d0c0572c746567d47e5165ce06f1,review_before_publication
+14,Hình 14: Sơ đồ Comparison of Data,/word/media/image30.png,assets/report_originals/figure_14_01_01.png,dac3d4af431fc68777a44afb43b939ea056b76aa17f97ca607e37c804b9a3b95,public_plot_or_empty_ui
+15,Hình 15: Sơ đồ so sánh các lần tinh chỉnh trên tập validation,/word/media/image31.png,assets/report_originals/figure_15_01_01.png,1ad942a49070c482ae08a2df7614d528ea000e1059ac5d80dcfb00703a252ba1,public_plot_or_empty_ui
+16,Hình 16: Kết quả thực nghiệm trên mô hình V4,/word/media/image32.png,report_figures/figure_16_01_01.png,e3e51acda402330d9bce418955b3d6626b979d0a8e3967303e615203f74fbefa,review_before_publication
+16,Hình 16: Kết quả thực nghiệm trên mô hình V4,/word/media/image33.png,report_figures/figure_16_02_01.png,1973a589cc8cf2af5454cffafd7de5f9345f2e465ffda47605b9612215e89a7a,review_before_publication
+16,Hình 16: Kết quả thực nghiệm trên mô hình V4,/word/media/image34.png,report_figures/figure_16_03_01.png,4e90464eeeb9d61a64553a39bfa17de6a31f73c355bd6a95cdb9f578dcb129c5,review_before_publication
+16,Hình 16: Kết quả thực nghiệm trên mô hình V4,/word/media/image35.png,report_figures/figure_16_04_01.png,c31dfd96ad9fb620056f138c30258fec18c9b15a0f7f3239b2a15daca28694fc,review_before_publication
+16,Hình 16: Kết quả thực nghiệm trên mô hình V4,/word/media/image36.png,report_figures/figure_16_05_01.png,431e84fb3ebb3bad6caacc15dd28796c26633941f7b8013973458c37cdf74107,review_before_publication
+16,Hình 16: Kết quả thực nghiệm trên mô hình V4,/word/media/image37.png,report_figures/figure_16_06_01.png,0e906a8910e1feac6d6774ee663dfaece6032a30adcaa816a232d5e715f9156b,review_before_publication
+16,Hình 16: Kết quả thực nghiệm trên mô hình V4,/word/media/image38.png,report_figures/figure_16_07_01.png,7d1f0e7c6ca05c94b87d92ab70b513cfb0ae4438dd9ad8aca88ba62bedccb0b5,review_before_publication
+16,Hình 16: Kết quả thực nghiệm trên mô hình V4,/word/media/image39.png,report_figures/figure_16_08_01.png,7c8e7850436f6af416644d9d322dfebc8837fecd5f06fe0d9f62ce1364cc7c89,review_before_publication
+16,Hình 16: Kết quả thực nghiệm trên mô hình V4,/word/media/image40.png,report_figures/figure_16_09_01.png,aa8e408297f245079f9d883af75226369b302f7e84c054bb4ccce8db7898e742,review_before_publication
+16,Hình 16: Kết quả thực nghiệm trên mô hình V4,/word/media/image41.png,report_figures/figure_16_10_01.png,b9b193936389f09f188e01de299405b01643aa79d6e0ab1d4415ec9e3fdde62c,review_before_publication
+17,Hình 17: Sơ đồ phân bố các chỉ số,/word/media/image42.png,assets/report_originals/figure_17_01_01.png,a94152f049f5bbe75bc13b0b11ecb183d98b677d3386b6e3b795bc2ea40f910a,public_plot_or_empty_ui
+18,Hình 18: Sơ đồ giá trị trung bình trên tập validation,/word/media/image43.png,assets/report_originals/figure_18_01_01.png,dfcba88b54863dac5dc1c05c010e660c8a344f82dc58c7eba658ede55fa9835f,public_plot_or_empty_ui
+19,Hình 19: Biểu đồ IoU-Dice,/word/media/image44.png,assets/report_originals/figure_19_01_01.png,8ee8a00a60f9b1ccf8062dd29b4704fa45c14ac533deae324abc2366822f01c2,public_plot_or_empty_ui
+20,Hình 20: Histogram of Dice Scores on Validation Set,/word/media/image45.png,assets/report_originals/figure_20_01_01.png,5a8d4e0826f3a999fd2ef64b4118c8e3090658dcf2510bdb612346333f205a30,public_plot_or_empty_ui
+21,Hình 21: Biểu đồ Tán xạ SSIM so với IoU,/word/media/image46.png,assets/report_originals/figure_21_01_01.png,5a23d8f295668cb8d31e8478bebb9046079a2594a2f10f05a19bb1fc83891755,public_plot_or_empty_ui
+22,Hình 22: Biểu đồ Loss Gap,/word/media/image47.png,assets/report_originals/figure_22_01_01.png,5f6702053561c44350b7f7bad452448ed615eb6d4dd56c215fd19f8368235471,public_plot_or_empty_ui
+23,Hình 23: Sơ đồ Learning Rate Schedule,/word/media/image48.png,assets/report_originals/figure_23_01_01.png,3d0221f28a11821d519e73b3f8aa8900129609ee3c6d76650923dd567740f36d,public_plot_or_empty_ui
+24,Hình 24: Giao diện ban đầu,/word/media/image49.png,assets/report_originals/figure_24_01_01.png,53fc531dc9f2009eb943a94f7e81b96f0abe3a28565590f65b33dc900ebd2064,public_plot_or_empty_ui
+25,Hình 25: Giao diện cho ra kết quả phân vùng video,/word/media/image50.png,report_figures/figure_25_01_01.png,aa75f6e8c444fef2e671741087d515246f4a1a1510b5e205360495404cc946b5,review_before_publication
+26,Hình 26: Giao diện cho ra kết quả phân vùng ảnh,/word/media/image51.png,report_figures/figure_26_01_01.png,6e1dd7a1a85139ff72f5b54f9dc7da10595c30795f798fc765999e9fc5c716eb,review_before_publication
+27,Hình 27: Phân bố cường độ pixel (RGB hoặc grayscale) trên data,/word/media/image52.png,report_figures/figure_27_01_01.png,56df115cfefb79d89e08cbc6817855213d7a06a55c055b8c9ab1f9a9653ef6a3,review_before_publication
+28,Hình 28: Phân bố cường độ pixel (RGB hoặc grayscale) trên data,/word/media/image53.png,report_figures/figure_28_01_01.png,4d3923f84802bd7c3abcdb871f9c0647ea75bd1000df8183d36728c2e23c9864,review_before_publication
+29,Hình 29: Phân bố cường độ pixel (RGB hoặc grayscale) trên data,/word/media/image54.png,report_figures/figure_29_01_01.png,eab9ad9e4413558c45913e9793f712a0a4786bd62ce6ebb1c80ba040af18d293,review_before_publication
+30,Hình 30: Code train AI tạo sinh,/word/media/image55.png,report_figures/figure_30_01_01.png,2c964c64eeaf5a316809516bea3524b1fcfc3b12d8505adbc6d5613ce4fd2d09,review_before_publication
+31,Hình 31:Code train AI tạo sinh,/word/media/image56.png,report_figures/figure_31_01_01.png,13279523c85725745e2c068b10fbbaa3cbf3dcc4beb07b67b613b0e80fe79b1e,review_before_publication

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>U2NET Image Segmentation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>U2NET Image Segmentation</h1>
+        
+        <div class="upload-section">
+            <input type="file" id="imageInput" accept="image/*">
+            <button id="uploadBtn">Upload & Predict</button>
+        </div>
+
+        <div class="images-section">
+            <div class="image-card">
+                <h2>Original Image</h2>
+                <img id="originalImg" src="" alt="Original" />
+            </div>
+
+            <div class="image-card">
+                <h2>Segmentation Result</h2>
+                <img id="resultImg" src="" alt="Result" />
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

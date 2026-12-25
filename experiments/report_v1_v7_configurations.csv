@@ -1,0 +1,144 @@
+report_version,component,before,after
+V1,Batch size,8,8
+V1,Shuffle train,Yes,Yes
+V1,num_workers,2,2
+V1,Optimizer,Adam,Adam
+V1,Learning rate,1e-4,1e-4
+V1,Weight decay,1e-4,1e-4
+V1,Early stopping patience,5,10
+V1,Scheduler,ReduceLROnPlateau,ReduceLROnPlateau
+V1,Scheduler mode,min,min
+V1,Epochs,20,50
+V1,Gradient clipping,1.0,1.0
+V1,Loss,Focal loss + Dice loss,Focal loss + Dice loss
+V1,remove_small_objects,min_size = 100,min_size = 100
+V1,Kỹ thuật,Tham số,Tham số
+V1,HorizontalFlip,p=0.5,p=0.5
+V1,VerticalFlip,p=0.3,p=0.3
+V1,RandomRotate90,p=0.3,p=0.3
+V1,RandomBrightnessContrast,"brightness=0.1, contrast=0.1, p=0.4","brightness=0.1, contrast=0.1, p=0.4"
+V1,GaussNoise,p=0.1,p=0.1
+V1,ToTensorV2,x,x
+V2,Batch size,8,8
+V2,Shuffle train,Yes,Yes
+V2,num_workers,2,2
+V2,Optimizer,Adam,Adam
+V2,Learning rate,1e-4,1.5e-4
+V2,Weight decay,1e-4,1e-4
+V2,Early stopping patience,10,10
+V2,Scheduler,ReduceLROnPlateau,ReduceLROnPlateau
+V2,Scheduler mode,min,min
+V2,Epochs,50,50
+V2,Gradient clipping,1.0,1.0
+V2,Loss,Focal loss + Dice loss,Focal loss + Dice loss
+V2,remove_small_objects,min_size = 100,min_size = 100
+V2,Kỹ thuật,Tham số,Tham số
+V2,HorizontalFlip,p=0.5,p=0.5
+V2,VerticalFlip,p=0.3,p=0.3
+V2,RandomRotate90,p=0.3,p=0.3
+V2,RandomBrightnessContrast,"brightness=0.1, contrast=0.1, p=0.4","brightness=0.1, contrast=0.1, p=0.4"
+V2,GaussNoise,p=0.1,p=0.1
+V2,ToTensorV2,x,x
+V3,Batch size,8,8
+V3,Shuffle train,Yes,Yes
+V3,num_workers,2,2
+V3,Optimizer,Adam,Adam
+V3,Learning rate,1.5e-4,2e-4
+V3,Weight decay,1e-4,1e-4
+V3,Early stopping patience,10,10
+V3,Scheduler,ReduceLROnPlateau,ReduceLROnPlateau
+V3,Scheduler mode,min,min
+V3,Epochs,50,50
+V3,Gradient clipping,1.0,1.0
+V3,Loss,Focal loss + Dice loss,Focal loss + Dice loss
+V3,remove_small_objects,min_size = 100,min_size = 100
+V3,Kỹ thuật,Tham số,Tham số
+V3,HorizontalFlip,p=0.5,p=0.5
+V3,VerticalFlip,p=0.3,p=0.3
+V3,RandomRotate90,p=0.3,p=0.3
+V3,RandomBrightnessContrast,"brightness=0.1, contrast=0.1, p=0.4","brightness=0.1, contrast=0.1, p=0.4"
+V3,GaussNoise,p=0.1,p=0.1
+V3,ToTensorV2,x,x
+V4,Batch size,8,8
+V4,Shuffle train,Yes,Yes
+V4,num_workers,2,2
+V4,Optimizer,Adam,Adam
+V4,Learning rate,2e-4,1e-4
+V4,Weight decay,1e-4,1e-4
+V4,Early stopping patience,10,10
+V4,Scheduler,ReduceLROnPlateau,ReduceLROnPlateau
+V4,Scheduler mode,min,min
+V4,Epochs,50,50
+V4,Gradient clipping,1.0,1.0
+V4,Loss,Focal loss + Dice loss,BCE+Dice
+V4,remove_small_objects,min_size = 100,min_size = 100
+V4,Kỹ thuật,Tham số,Tham số
+V4,HorizontalFlip,p=0.5,p=0.5
+V4,VerticalFlip,p=0.3,p=0.3
+V4,RandomRotate90,p=0.3,p=0.3
+V4,RandomBrightnessContrast,"brightness=0.1, contrast=0.1, p=0.4","brightness=0.1, contrast=0.1, p=0.4"
+V4,GaussNoise,p=0.1,p=0.1
+V4,ToTensorV2,x,x
+V5,Batch size,8,8
+V5,Shuffle train,Yes,Yes
+V5,num_workers,2,2
+V5,Optimizer,Adam,Adam
+V5,Learning rate,1e-4,2e-4
+V5,Weight decay,1e-4,1e-4
+V5,Early stopping patience,10,10
+V5,Scheduler,ReduceLROnPlateau,ReduceLROnPlateau
+V5,Scheduler mode,min,min
+V5,Epochs,50,50
+V5,Gradient clipping,1.0,1.0
+V5,Loss,BCE+Dice,BCE+Dice
+V5,remove_small_objects,min_size = 100,min_size = 100
+V5,Kỹ thuật,Tham số,Tham số
+V5,HorizontalFlip,p=0.5,p=0.5
+V5,VerticalFlip,p=0.3,p=0.3
+V5,RandomRotate90,p=0.3,p=0.3
+V5,RandomBrightnessContrast,"brightness=0.1, contrast=0.1, p=0.4","brightness=0.1, contrast=0.1, p=0.4"
+V5,ElasticTransform,Không có,p=0.1
+V5,GaussNoise,p=0.1,p=0.1
+V5,ToTensorV2,x,x
+V6,Batch size,8,8
+V6,Shuffle train,Yes,Yes
+V6,num_workers,2,2
+V6,Optimizer,Adam,Adam
+V6,Learning rate,1.5e-4,2e-4
+V6,Weight decay,1e-4,1e-4
+V6,Early stopping patience,10,10
+V6,Scheduler,ReduceLROnPlateau,ReduceLROnPlateau
+V6,Scheduler mode,min,min
+V6,Epochs,50,50
+V6,Gradient clipping,1.0,1.0
+V6,Loss,Focal loss + Dice loss,BCE+Dice
+V6,remove_small_objects,min_size = 100,min_size = 20
+V6,Kỹ thuật,Tham số,Tham số
+V6,HorizontalFlip,p=0.5,p=0.5
+V6,VerticalFlip,p=0.3,p=0.3
+V6,RandomRotate90,p=0.3,p=0.3
+V6,RandomBrightnessContrast,"brightness=0.1,contrast=0.1, p=0.4","brightness=0.1, contrast=0.1, p=0.4"
+V6,ElasticTransform,p=0.1,p=0.1
+V6,GaussNoise,p=0.1,p=0.1
+V6,ToTensorV2,x,x
+V7,Batch size,8,12
+V7,Shuffle train,Yes,Yes
+V7,num_workers,2,2
+V7,Optimizer,Adam,Adam
+V7,Learning rate,1e-4,1e-4
+V7,Weight decay,1e-4,1e-4
+V7,Early stopping patience,10,10
+V7,Scheduler,ReduceLROnPlateau,ReduceLROnPlateau
+V7,Scheduler mode,min,min
+V7,Epochs,50,50
+V7,Gradient clipping,1.0,1.0
+V7,Loss,BCE+Dice,BCE+Dice
+V7,remove_small_objects,min_size = 100,min_size = 100
+V7,Kỹ thuật,Tham số,Tham số
+V7,HorizontalFlip,p=0.5,p=0.5
+V7,VerticalFlip,p=0.3,p=0.3
+V7,RandomRotate90,p=0.3,p=0.3
+V7,RandomBrightnessContrast,"brightness=0.1, contrast=0.1, p=0.4","brightness=0.1, contrast=0.1, p=0.4"
+V7,ElasticTransform,p=0.1,p=0.1
+V7,GaussNoise,p=0.1,p=0.1
+V7,ToTensorV2,x,x

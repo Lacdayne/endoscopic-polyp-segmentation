@@ -1,0 +1,15 @@
+# Runtime/training dependencies found in original imports.
+# Version compatibility must be checked against the original environment.
+# Install a matched torch/torchvision build for your CPU/CUDA separately if needed.
+torch
+torchvision
+numpy
+opencv-python
+albumentations
+flask
+flask-cors
+pillow
+matplotlib
+seaborn
+scikit-learn
+tqdm

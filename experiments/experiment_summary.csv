@@ -1,0 +1,11 @@
+experiment,epoch_rows,peak_logged_dice,peak_dice_epoch,min_val_loss,min_loss_epoch,dice_at_min_loss,original_log
+batch12_lr1e-4_ep50_th0.55,50,0.8585,50,1.3399,42,0.8536,image_segmentation/results/batch12_lr1e-4_ep50_th0.55/training_log_batch12_lr1e-4_ep50_th0.55.csv
+batch8_lr1.5e-4_ep50,50,0.8164,45,0.7283,47,0.8065,image_segmentation/results/batch8_lr1.5e-4_ep50/training_log_batch8_lr1.5e-4_ep50.csv
+batch8_lr1e-4_ep100,63,0.8696,54,1.3406,54,0.8696,image_segmentation/results/batch8_lr1e-4_ep100/training_log_batch8_lr1e-4_ep100.csv
+batch8_lr1e-4_ep100_main,100,0.8807,96,1.3369,96,0.8807,image_segmentation/results/batch8_lr1e-4_ep100_main/training_log_batch8_lr1e-4_ep100_main.csv
+batch8_lr1e-4_ep20,20,0.7214,18,0.7412,16,0.7179,image_segmentation/results/batch8_lr1e-4_ep20/training_log_batch8_lr1e-4_ep20.csv
+batch8_lr1e-4_ep50,50,0.8181,47,0.7281,47,0.8181,image_segmentation/results/batch8_lr1e-4_ep50/training_log_batch8_lr1e-4_ep50.csv
+batch8_lr1e_4_ep50_lossBCE_Dice,50,0.8604,50,1.3444,49,0.8599,image_segmentation/results/batch8_lr1e_4_ep50_lossBCE_Dice/training_log_batch8_lr1e-4_ep50_lossBCE_Dice.csv
+batch8_lr1e_4_ep50_lossBCE_Dice_ElasticTransform,50,0.8515,47,1.3470,47,0.8515,image_segmentation/results/batch8_lr1e_4_ep50_lossBCE_Dice_ElasticTransform/training_log_batch8_lr1e-4_ep50_lossBCE_Dice_ElasticTransform.csv
+batch8_lr1e_4_ep50_min20,50,0.8411,45,1.3502,45,0.8411,image_segmentation/results/batch8_lr1e_4_ep50_min20/training_log_batch8_lr1e-4_ep50_min20.csv
+batch8_lr2e-4_ep50,49,0.8028,40,0.7287,40,0.8028,image_segmentation/results/batch8_lr2e-4_ep50/training_log_batch8_lr2e-4_ep50.csv
