@@ -67,4 +67,4 @@ Original source includes frame extraction, teacher mask generation, sequence dat
 | 23 | [Hình 23: Sơ đồ Learning Rate Schedule](../assets/report_originals/figure_23_01_01.png) |
 | 24 | [Hình 24: Giao diện ban đầu](../assets/report_originals/figure_24_01_01.png) |
 
-The [figure manifest](report_original_figure_manifest.csv) records provenance, original embedded-image hashes, and which medical/example figures are retained in the private review package. No patient media is included in the default Git payload.
+The [figure manifest](report_original_figure_manifest.csv) records provenance, original embedded-image hashes, and which medical/example figures are retained in the private review package. Selected historical V4 and application previews with display-only metadata redactions are available in the [demo gallery](../assets/demo/README.md). Raw source videos and the full report remain outside Git.

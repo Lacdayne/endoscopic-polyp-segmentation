@@ -2,6 +2,8 @@
 
 The original report lists Python 3.10.12, PyTorch 2.1.0/CUDA 11.8 and OpenCV 4.8; the original video guide also mentions Albumentations 1.4.3 and CUDA 12.1. The exact historic environment cannot be reconstructed without the original lockfile. The requirements are source-derived, not a verified pinned environment.
 
+The repository can be cloned publicly. The model registry contains hashes and expected paths, not downloadable binaries; local inference requires access to the original checkpoints. To view outputs without installing dependencies or weights, see the [demo gallery](../assets/demo/README.md).
+
 In a compatible Python virtual environment with matching PyTorch/torchvision:
 
 ```bash
